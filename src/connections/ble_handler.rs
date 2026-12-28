@@ -59,7 +59,7 @@ pub enum BleId {
 impl BleId {
     /// Constructs BLE ID from the name used by Meshtastic.
     ///
-    /// The first parts of the name is the Meshtastic short name and it ends with `_abcd`, where
+    /// The first part of the name is the Meshtastic short name and it ends with `_abcd`, where
     /// `abcd` are the last 4 hex-digits of the MAC address.
     ///
     /// A device with a short name "ZG1" and a MAC address ending with `2ef4` has name "ZG1_2ef4".

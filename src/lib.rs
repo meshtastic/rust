@@ -24,10 +24,10 @@ pub use prost::Message;
 /// If successful, the `connect` method will return a tuple of the `ConnectedStreamApi`
 /// instance, as well as a `PacketReceiver`. The `PacketReceiver` is a tokio channel
 /// that can be used to listen to incoming packets from the radio. Since the user is now
-/// connected to the radio. the resulting `ConnectedStreamApi` instance will then be able
+/// connected to the radio, the resulting `ConnectedStreamApi` instance will then be able
 /// to access the `configure` method, as well as some additional low-level sender methods.
 ///
-/// The `configure` method requests the current radio configuration, will return an updated
+/// The `configure` method requests the current radio configuration and will return an updated
 /// instance of the `ConnectedStreamApi` struct. This resulting instance will then have access
 /// to the full set of API sender methods.
 ///
