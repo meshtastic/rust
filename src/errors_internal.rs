@@ -97,7 +97,7 @@ pub enum InternalStreamError {
     #[error("Stream has reached EOF")]
     Eof,
 
-    /// An error indicatiing that the connection has been lost and both reading and writing are
+    /// An error indicating that the connection has been lost and both reading and writing are
     /// not possible anymore.
     #[error("Connection lost")]
     ConnectionLost,

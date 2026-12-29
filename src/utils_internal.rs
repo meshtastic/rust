@@ -230,7 +230,7 @@ pub async fn build_tcp_stream(
 ///
 /// # Errors
 ///
-/// Fails if the Blueetooth scan fails.
+/// Fails if the Bluetooth scan fails.
 #[cfg(feature = "bluetooth-le")]
 pub async fn available_ble_devices(scan_duration: Duration) -> Result<Vec<BleDevice>, Error> {
     BleHandler::available_ble_devices(scan_duration).await
@@ -376,7 +376,7 @@ where
 }
 
 /// A helper function that takes a vector of bytes (u8) representing an encoded packet, and
-/// reuturns a new vector of bytes representing the encoded packet with the required packet
+/// returns a new vector of bytes representing the encoded packet with the required packet
 /// header attached.
 ///
 /// The header format is shown below:
